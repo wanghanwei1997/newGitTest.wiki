@@ -9,3 +9,5 @@ https://stackoverflow.com/questions/7438313/pushing-to-git-returning-error-code-
 
 ### this is title
 ## this is subtitle
+- this is an item list
+- another bullet
