@@ -13,3 +13,13 @@ https://stackoverflow.com/questions/7438313/pushing-to-git-returning-error-code-
 - another bullet
 
 $\lambda = 2c^2$
+
+# Git Command
+dir /d E:\
+cd
+git init
+git status
+git add -A
+git rm (remove)
+git pull
+git clone
